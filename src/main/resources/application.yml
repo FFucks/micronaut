@@ -1,0 +1,6 @@
+micronaut:
+  application:
+    name: demo
+netty:
+  default:
+    port: 8080
