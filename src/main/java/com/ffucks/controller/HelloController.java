@@ -17,4 +17,8 @@ public class HelloController {
     public String hello() {
         return service.getMessage();
     }
+
+    public String create(@RequestBody GreetingRequest request) {
+        return request.getMessage();
+    }
 }
